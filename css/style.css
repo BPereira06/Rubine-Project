@@ -1,0 +1,323 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  overflow-x: hidden;
+}
+
+body {
+  font-family: "Ropa Sans", sans-serif;
+  overflow-x: hidden;
+  background-color: black;
+}
+
+img {
+  max-width: 100%;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 12px;
+}
+
+.btn {
+  color: #FFF;
+  text-transform: uppercase;
+  text-decoration: none;
+  text-align: center;
+  display: inline-block;
+  border-radius: 5px;
+  border: 1px solid #C57571;
+  background: #3A0206;
+  padding: 12px 48px;
+  transition: 0.5s background;
+}
+
+.btn-outline {
+  background-color: transparent;
+}
+
+.btn:hover {
+  background-color: black;
+}
+
+
+.logo {
+  scale: 50;
+  position: fixed;
+  top: 48%;
+  left: 48%;
+  z-index: 1000;
+  filter: drop-shadow(2px 2px 5px rgba(0, 0, 0, 0.3));
+}
+
+/* ==============================
+   INTRO 
+   ============================== */
+.intro {
+  pointer-events: none;
+  top: 0;
+  left: 0;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: black;
+  overflow: hidden;
+}
+
+.intro span {
+  font-size: 150px;
+  font-family: "Oswald", sans-serif;
+  text-align: center;
+  text-transform: uppercase;
+  color: #880c18;
+}
+
+.intro p {
+  color: white;
+}
+
+/* ==============================
+   HERO SECTION
+   ============================== */
+.hero {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background-image: url(../img/background.jpg);
+  background-size: cover;
+}
+
+.lata {
+  transform: rotate(10deg);
+}
+
+.flex-hero {
+  margin-top: 48px;
+  display: flex;
+  justify-content: space-between;
+  column-gap: 48px;
+}
+
+.conteudo .title {
+  font-family: "Oswald", sans-serif;
+  text-transform: uppercase;
+}
+
+.conteudo .title h1 {
+  font-size: 80px;
+  line-height: 70%;
+  margin-bottom: 8px;
+  transform: translateX(-5px);
+  color: #ffffff;
+}
+
+.conteudo .title span {
+  display: block;
+  font-size: 28px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.conteudo h2 {
+  font-size: 36px;
+  font-weight: normal;
+  color: #ffffff;
+  margin: 24px 0;
+}
+
+.conteudo .s-info {
+  display: flex;
+  column-gap: 80px;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+}
+
+.conteudo .s-info span {
+  font-size: 14px;
+  font-family: "Oswald", sans-serif;
+  line-height: 100%;
+}
+
+.conteudo .s-info h3 {
+  font-family: "Oswald", sans-serif;
+  font-size: 36px;
+  color: rgba(255, 255, 255, 0.6);
+  line-height: 80%;
+}
+
+.conteudo .cta {
+  display: flex;
+  column-gap: 24px;
+}
+
+/* ==============================
+   SOBRE 
+   ============================== */
+.sobre {
+  background-color: #FFEDCC;
+  padding-top: 24px;
+  padding-bottom: 24px;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+  z-index: 1;
+  
+  mask-image: url(../img/copo.svg);
+  mask-repeat: no-repeat;
+  mask-position: center;
+  mask-size: 150vw;
+}
+
+.flex-sobre {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: 48px;
+}
+
+.descricao p {
+  font-size: 20px;
+  margin: 20px 0;
+  line-height: 130%;
+  color: #666666;
+}
+
+.descricao h2 {
+  font-family: "Oswald", sans-serif;
+  font-size: 64px;
+  text-transform: uppercase;
+  color: #3A0206;
+}
+
+.descricao h3 {
+  font-size: 36px;
+  color: #3A0206;
+}
+
+.descricao h4 {
+  font-size: 24px;
+  text-transform: uppercase;
+  font-family: "Oswald", sans-serif;
+  color: #87101F;
+}
+
+/* ==============================
+   VIDEO SECTION
+   ============================== */
+.video {
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.video h2 {
+  position: absolute;
+  z-index: 1;
+  font-size: 60px;
+  line-height: 70%;
+  margin-bottom: 8px;
+  color: #ffffff;
+  text-align: center;
+}
+
+.video video{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.1;
+}
+
+/* ==============================
+   MEDIA QUERIES
+   ============================== */
+@media (max-width: 1024px) {
+
+  .intro,
+  .hero,
+  .sobre {
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  .logo {
+    width: 50px;
+  }
+
+  .btn {
+    display: block;
+  }
+
+  .lata img,
+  .copo img {
+    max-width: 120px;
+  }
+
+  .intro span {
+    font-size: 64px;
+  }
+  
+  .flex-hero {
+    flex-direction: column-reverse;
+    align-items: center;
+    padding-bottom: 48px;
+  }
+
+  .conteudo .title h1,
+  .sobre h2 {
+    font-size: 56px;
+  }
+
+  .conteudo h2 {
+    font-size: 24px;
+  }
+
+  .conteudo .s-info {
+    column-gap: 40px;
+  }
+
+  .conteudo .s-info span {
+    font-size: 12px;
+  }
+
+  .conteudo .s-info h3 {
+    font-size: 20px;
+  }
+
+  .cta {
+    flex-direction: column;
+    row-gap: 12px;
+  }
+
+  .flex-sobre {
+    flex-direction: column-reverse;
+    align-items: center;
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+
+  .descricao h3 {
+    font-size: 24px;
+  }
+
+  .descricao h4 {
+    font-size: 20px;
+  }
+
+  .sobre {
+    background-color: #FFEDCC;
+    mask-size: 360vw;
+  }
+}
